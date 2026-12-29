@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Student Learning</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f0f5ff;
+  color: #222;
+}
+
+header {
+  background: linear-gradient(120deg, #1649c8, #7c42e8);
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+header h1 {
+  font-size: 30px;
+}
+
+nav {
+  background: #102d70;
+  padding: 14px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+  font-weight: bold;
+}
+
+section {
+  padding: 22px;
+  margin: 18px;
+  background: white;
+  border-radius: 15px;
+}
+
+h2 {
+  color: #1649c8;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 14px;
+}
+
+.card {
+  background: #e9efff;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+button {
+  background: #2456d8;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #1239a5;
+}
+
+footer {
+  background: #102d70;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🎓 Smart Student Learning</h1>
+  <p>Learn Something New Every Day!</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#subjects">Subjects</a>
+  <a href="#activities">Activities</a>
+  <a href="#about">About</a>
+</nav>
+
+<section id="home">
+  <h2>Welcome Students! 👋</h2>
+  <p>Welcome to your learning world.
+  Explore subjects, discover new facts,
+  and improve your knowledge every day!</p>
+</section>
+
+<section id="subjects">
+  <h2>📚 Explore Subjects</h2>
+  <div class="cards">
+    <div class="card">📖<h3>English</h3>
+      <p>Words and grammar</p></div>
+    <div class="card">🔢<h3>Mathematics</h3>
+      <p>Numbers and puzzles</p></div>
+    <div class="card">🔬<h3>Science</h3>
+      <p>Discover the world</p></div>
+    <div class="card">🌍<h3>Social Studies</h3>
+      <p>History and geography</p></div>
+    <div class="card">💻<h3>Computer</h3>
+      <p>Learn technology</p></div>
+    <div class="card">🎨<h3>Creativity</h3>
+      <p>Art and imagination</p></div>
+  </div>
+</section>
+
+<section id="activities">
+  <h2>🎮 Fun Learning Activity</h2>
+  <p id="question">What is 5 + 5?</p>
+  <button onclick="checkAnswer(10)">Answer: 10</button>
+  <button onclick="checkAnswer(8)">Answer: 8</button>
+  <p id="result"></p>
+</section>
+
+<section id="about">
+  <h2>🌟 About This Website</h2>
+  <p>This website is created to help students
+  learn extra knowledge in a fun and simple way.</p>
+  <p>Learning is for everyone!</p>
+</section>
+
+<footer>
+  <p>© 2026 Smart Student Learning</p>
+  <p>Keep Learning. Keep Growing! 🚀</p>
+</footer>
+
+<script>
+function checkAnswer(answer) {
+  if (answer === 10) {
+    document.getElementById("result").innerHTML =
+      "🎉 Excellent! Correct answer!";
+  } else {
+    document.getElementById("result").innerHTML =
+      "Try again! You can do it!";
+  }
+}
+</script>
+
+</body>
+</html>
